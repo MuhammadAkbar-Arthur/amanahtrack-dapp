@@ -106,7 +106,7 @@ Seluruh transaksi *live* berikut dieksekusi terhadap kontrak `AmanahTrack` di al
 | ID | Skenario Uji | Aktor | Status | Tx Hash Sepolia / Bukti | Tautan Sepolia Etherscan |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | E2E-00 | Deployment kontrak `AmanahTrack` | Deployer | **PASS** | `0xbcb3b31ee98b25445eadd2006fd71d67caddb511d5baa705f899420297f68f80` | [Lihat Tx](https://sepolia.etherscan.io/tx/0xbcb3b31ee98b25445eadd2006fd71d67caddb511d5baa705f899420297f68f80) |
-| E2E-01 | `CampaignCreated` (Seed Kampanye Flagship Gaza) | Account 1 (Creator) | **PASS** | `[DATA BELUM DILAMPIRKAN — cek /audit]` | `[Cek Sepolia Etherscan /audit]` |
+| E2E-01 | `CampaignCreated` (Seed Kampanye Flagship Gaza) | Account 1 (Creator) | **PASS** | `0x96c4c7953c46400a8596cb5d8bf332ce163a1926f825dfeffe0d980dcc20cd87` | [Lihat Tx](https://sepolia.etherscan.io/tx/0x96c4c7953c46400a8596cb5d8bf332ce163a1926f825dfeffe0d980dcc20cd87) |
 | E2E-02 | `Donated` (Donasi ke Kampanye #0 & perhitungan bobot $\sqrt{\text{donasi}}$) | Account 2 (Donor) | **PASS** | `0xef290f2dd8671cfeedc7deace6a9a7effab44a6eb5a9a96d70e1c326eb0b3f38` | [Lihat Tx](https://sepolia.etherscan.io/tx/0xef290f2dd8671cfeedc7deace6a9a7effab44a6eb5a9a96d70e1c326eb0b3f38) |
 | E2E-03 | `MilestoneRejected` (Penolakan putaran #1 pasca-tenggat untuk membuka pengajuan ulang) | Publik / Donor | **PASS** | `0xc69dd5bfdf0952de706f0540ec0b35fd63df10084fbf028537e877649799648a` | [Lihat Tx](https://sepolia.etherscan.io/tx/0xc69dd5bfdf0952de706f0540ec0b35fd63df10084fbf028537e877649799648a) |
 | E2E-04 | `MilestoneProposed` (Unggah `kuitansi_gaza_asli.txt` → `bytes32 proofHash` SHA-256, Milestone 0 `0.002 ETH`) | Account 1 (Creator) | **PASS** | `0x6ec1307fddfab655ca88ca4442877cf1b0e5a838db45b83defa9da34ce8114f5` | [Lihat Tx](https://sepolia.etherscan.io/tx/0x6ec1307fddfab655ca88ca4442877cf1b0e5a838db45b83defa9da34ce8114f5) |
@@ -142,7 +142,7 @@ Seluruh tangkapan layar aktual berikut tersedia di direktori `docs/screenshots/`
 1. `[1]` V. Buterin, "A Next-Generation Smart Contract and Decentralized Application Platform," *Ethereum White Paper*, 2014. [Daring]. Tersedia: https://ethereum.org/en/whitepaper/
 2. `[2]` G. Wood, "Ethereum: A Secure Decentralised Generalised Transaction Ledger," *Ethereum Project Yellow Paper*, 2014.
 3. `[3]` V. Buterin, Z. Hitzig, dan E. G. Weyl, "A Flexible Design for Funding Public Goods," *Management Science*, vol. 65, no. 11, hlm. 5171–5187, Nov. 2019.
-4. `[4]` A. Moody dkk., "EIP-1153: Transient Storage Opcodes," *Ethereum Improvement Proposals*, 2022. [Daring]. Tersedia: https://eips.ethereum.org/EIPS/eip-1153
+4. `[4]` A. Akhunov dan M. Salem, "EIP-1153: Transient Storage Opcodes," *Ethereum Improvement Proposals*, 2022. [Daring]. Tersedia: https://eips.ethereum.org/EIPS/eip-1153
 5. `[5]` E. Marks dkk., "EIP-3326: Wallet Switch Ethereum Chain RPC Method (`wallet_switchEthereumChain`)," *Ethereum Improvement Proposals*, 2021. [Daring]. Tersedia: https://eips.ethereum.org/EIPS/eip-3326
 6. `[6]` J. Feist, G. Grieco, dan A. Groce, "Slither: A Static Analysis Framework for Smart Contracts," dalam *Proc. IEEE/ACM 2nd Int. Workshop on Emerging Trends in Software Engineering for Blockchain (WETSEB)*, 2019, hlm. 8–15.
 7. `[7]` N. Atzei, M. Bartoletti, dan T. Cimoli, "A Survey of Attacks on Ethereum Smart Contracts (SoK)," dalam *Proc. Principles of Security and Trust (POST)*, 2017, hlm. 164–186.

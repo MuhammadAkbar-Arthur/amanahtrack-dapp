@@ -16,6 +16,10 @@ frontend/dist/
 # Logs
 *.log
 
+# Paper drafts (excluded to avoid Turnitin self-plagiarism on public GitHub)
+docs/AmanahTrack_Paper_JCOSINE.docx
+docs/PAPER_JCOSINE_DRAFT.*
+
 # OS temporary files
 .DS_Store
 Thumbs.db

@@ -1,0 +1,87 @@
+TY  - GEN
+AU  - Buterin, Vitalik
+TI  - A Next-Generation Smart Contract and Decentralized Application Platform
+PY  - 2014
+PB  - Ethereum White Paper
+UR  - https://ethereum.org/en/whitepaper/
+ER  -
+
+TY  - JOUR
+AU  - Wood, Gavin
+TI  - Ethereum: A Secure Decentralised Generalised Transaction Ledger
+JO  - Ethereum Project Yellow Paper
+PY  - 2014
+ER  -
+
+TY  - JOUR
+AU  - Buterin, Vitalik
+AU  - Hitzig, Zoë
+AU  - Weyl, E. Glen
+TI  - A Flexible Design for Funding Public Goods
+JO  - Management Science
+PY  - 2019
+VL  - 65
+IS  - 11
+SP  - 5171
+EP  - 5187
+DO  - 10.1287/mnsc.2019.3337
+ER  -
+
+TY  - ELEC
+AU  - Akhunov, Alexey
+AU  - Salem, Moody
+TI  - EIP-1153: Transient Storage Opcodes
+PB  - Ethereum Improvement Proposals
+PY  - 2022
+UR  - https://eips.ethereum.org/EIPS/eip-1153
+ER  -
+
+TY  - ELEC
+AU  - Marks, Erik
+TI  - EIP-3326: Wallet Switch Ethereum Chain RPC Method (wallet_switchEthereumChain)
+PB  - Ethereum Improvement Proposals
+PY  - 2021
+UR  - https://eips.ethereum.org/EIPS/eip-3326
+ER  -
+
+TY  - CONF
+AU  - Feist, Josselin
+AU  - Grieco, Gustavo
+AU  - Groce, Alex
+TI  - Slither: A Static Analysis Framework for Smart Contracts
+T2  - Proc. IEEE/ACM 2nd Int. Workshop on Emerging Trends in Software Engineering for Blockchain (WETSEB)
+PY  - 2019
+SP  - 8
+EP  - 15
+ER  -
+
+TY  - CONF
+AU  - Atzei, Nicola
+AU  - Bartoletti, Massimo
+AU  - Cimoli, Tiziana
+TI  - A Survey of Attacks on Ethereum Smart Contracts (SoK)
+T2  - Proc. Principles of Security and Trust (POST)
+PY  - 2017
+SP  - 164
+EP  - 186
+ER  -
+
+TY  - ELEC
+AU  - Smart Contract Weakness Classification (SWC Registry)
+TI  - SWC-107 (Reentrancy) & SWC-113 (DoS with Failed Call)
+UR  - https://swcregistry.io/
+ER  -
+
+TY  - ELEC
+AU  - OpenZeppelin
+TI  - OpenZeppelin Contracts v5.x Documentation (ReentrancyGuardTransient, Math.sqrt)
+UR  - https://docs.openzeppelin.com/contracts/5.x/
+ER  -
+
+TY  - RPRT
+AU  - W3C
+TI  - Web Cryptography API (SHA-256 Digest)
+PY  - 2017
+PB  - W3C Recommendation
+UR  - https://www.w3.org/TR/WebCryptoAPI/
+ER  -
