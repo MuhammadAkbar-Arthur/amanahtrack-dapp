@@ -126,11 +126,11 @@ Seluruh tangkapan layar aktual berikut tersedia di direktori `docs/screenshots/`
 | :--- | :--- | :--- | :--- |
 | **Fig. 1** | `docs/screenshots/01_explorer_publik.png` | `/` | Halaman *Public Explorer* AmanahTrack yang menampilkan kampanye *flagship* Gaza secara *read-only* tanpa login MetaMask. |
 | **Fig. 2** | `docs/screenshots/02_proteksi_jaringan.png` | Navbar (MetaMask) | Mekanisme proteksi jaringan dan tombol *auto-switch* ke Ethereum Sepolia (`Chain ID 11155111` / EIP-3326). |
-| **Fig. 3a** | `docs/screenshots/03_donasi_quadratic1.png` | `/campaign/0` | Form donasi cepat dan pratinjau bobot *Quadratic Voting* ($\sqrt{\text{donasi}}$) sebelum transaksi donasi dikirim. |
-| **Fig. 3b** | `docs/screenshots/03_donasi_quadratic2.png` | `/campaign/0` | Pembaruan progres pendanaan dan `totalQuadraticWeight` *on-chain* setelah donasi terkonfirmasi di Sepolia. |
-| **Fig. 4** | `docs/screenshots/04_propose_milestone.png` | `/dashboard` | Antarmuka *Creator* saat mengunggah berkas bukti kuitansi untuk menghasilkan `bytes32 proofHash` SHA-256 dan mengajukan pencairan milestone. |
+| **Fig. 3a** | `docs/screenshots/03_donasi_quadratic1.png` | MetaMask (`/campaign/0`) | Konfirmasi transaksi MetaMask pada donasi tahap pertama sebesar `0,003 SepoliaETH` (`0x626b6...548d7`) menuju kontrak *escrow* AmanahTrack. |
+| **Fig. 3b** | `docs/screenshots/03_donasi_quadratic2.png` | MetaMask (`/campaign/0`) | Konfirmasi transaksi MetaMask pada donasi lanjutan sebesar `0,001 SepoliaETH` (`0xbe76c...bfb4f`) untuk memverifikasi pembaruan bobot $O(1)$. |
+| **Fig. 4** | `docs/screenshots/04_propose_milestone.png` | MetaMask (`/dashboard`) | Konfirmasi interaksi kontrak MetaMask saat *Creator* mengajukan proposal pencairan milestone putaran pertama (`0xac9d3...d3b56`). |
 | **Fig. 5a** | `docs/screenshots/05a_sha256_palsu.png` | `/campaign/0` | Verifikator integritas kuitansi lokal mendeteksi ketidakcocokan hash (`TIDAK COCOK / TERUBAH`) saat diuji dengan berkas `kuitansi_gaza_palsu.txt`. |
-| **Fig. 5b** | `docs/screenshots/05b_sha256_asli.png` | `/campaign/0` | Verifikator integritas kuitansi lokal mengonfirmasi kesesuaian hash (`COCOK / ASLI`) saat diuji dengan berkas `kuitansi_gaza_asli.txt`. |
+| **Fig. 5b** | `docs/screenshots/05b_sha256_asli.png` | `/campaign/0` | Verifikator integritas kuitansi lokal mengonfirmasi kesesuaian hash (`COCOK / ASLI`) saat diuji dengan berkas `kuitansi_gaza_asli.txt.txt`. |
 | **Fig. 5c** | `docs/screenshots/05c_quadratic_voting_release.png` | `/campaign/0` | Eksekusi *Quadratic Voting* setuju oleh donatur serta pencairan milestone ke saldo *Pull-Vault*. |
 | **Fig. 6** | `docs/screenshots/06_pull_vault.png` | `/dashboard` | Panel brankas *Pull-over-Push Vault* (`pendingWithdrawals`) dan penarikan dana `withdrawFunds()` oleh *Creator*. |
 | **Fig. 7** | `docs/screenshots/07_audit_trail.png` | `/audit` | Halaman *On-Chain Audit Trail* yang menampilkan riwayat peristiwa kontrak secara kronologis beserta tautan verifikasi Sepolia Etherscan. |
@@ -142,10 +142,10 @@ Seluruh tangkapan layar aktual berikut tersedia di direktori `docs/screenshots/`
 1. `[1]` V. Buterin, "A Next-Generation Smart Contract and Decentralized Application Platform," *Ethereum White Paper*, 2014. [Daring]. Tersedia: https://ethereum.org/en/whitepaper/
 2. `[2]` G. Wood, "Ethereum: A Secure Decentralised Generalised Transaction Ledger," *Ethereum Project Yellow Paper*, 2014.
 3. `[3]` V. Buterin, Z. Hitzig, dan E. G. Weyl, "A Flexible Design for Funding Public Goods," *Management Science*, vol. 65, no. 11, hlm. 5171–5187, Nov. 2019.
-4. `[4]` A. Akhunov dan M. Salem, "EIP-1153: Transient Storage Opcodes," *Ethereum Improvement Proposals*, 2022. [Daring]. Tersedia: https://eips.ethereum.org/EIPS/eip-1153
-5. `[5]` E. Marks dkk., "EIP-3326: Wallet Switch Ethereum Chain RPC Method (`wallet_switchEthereumChain`)," *Ethereum Improvement Proposals*, 2021. [Daring]. Tersedia: https://eips.ethereum.org/EIPS/eip-3326
-6. `[6]` J. Feist, G. Grieco, dan A. Groce, "Slither: A Static Analysis Framework for Smart Contracts," dalam *Proc. IEEE/ACM 2nd Int. Workshop on Emerging Trends in Software Engineering for Blockchain (WETSEB)*, 2019, hlm. 8–15.
-7. `[7]` N. Atzei, M. Bartoletti, dan T. Cimoli, "A Survey of Attacks on Ethereum Smart Contracts (SoK)," dalam *Proc. Principles of Security and Trust (POST)*, 2017, hlm. 164–186.
-8. `[8]` Smart Contract Weakness Classification (SWC Registry), "SWC-107 (Reentrancy) & SWC-113 (DoS with Failed Call)." [Daring]. Tersedia: https://swcregistry.io/
-9. `[9]` OpenZeppelin, "OpenZeppelin Contracts v5.x Documentation (`ReentrancyGuardTransient`, `Math.sqrt`)." [Daring]. Tersedia: https://docs.openzeppelin.com/contracts/5.x/
-10. `[10]` W3C, "Web Cryptography API (SHA-256 Digest)," *W3C Recommendation*, 2017. [Daring]. Tersedia: https://www.w3.org/TR/WebCryptoAPI/
+4. `[4]` N. Atzei, M. Bartoletti, dan T. Cimoli, "A Survey of Attacks on Ethereum Smart Contracts (SoK)," dalam *Proc. Principles of Security and Trust (POST)*, 2017, hlm. 164–186.
+5. `[5]` Smart Contract Weakness Classification (SWC Registry), "SWC-107 (Reentrancy) & SWC-113 (DoS with Failed Call)." [Daring]. Tersedia: https://swcregistry.io/
+6. `[6]` OpenZeppelin, "OpenZeppelin Contracts v5.x Documentation (`ReentrancyGuardTransient`, `Math.sqrt`)." [Daring]. Tersedia: https://docs.openzeppelin.com/contracts/5.x/
+7. `[7]` A. Akhunov dan M. Salem, "EIP-1153: Transient Storage Opcodes," *Ethereum Improvement Proposals*, 2022. [Daring]. Tersedia: https://eips.ethereum.org/EIPS/eip-1153
+8. `[8]` W3C, "Web Cryptography API (SHA-256 Digest)," *W3C Recommendation*, 2017. [Daring]. Tersedia: https://www.w3.org/TR/WebCryptoAPI/
+9. `[9]` J. Feist, G. Grieco, dan A. Groce, "Slither: A Static Analysis Framework for Smart Contracts," dalam *Proc. IEEE/ACM 2nd Int. Workshop on Emerging Trends in Software Engineering for Blockchain (WETSEB)*, 2019, hlm. 8–15.
+10. `[10]` E. Marks dkk., "EIP-3326: Wallet Switch Ethereum Chain RPC Method (`wallet_switchEthereumChain`)," *Ethereum Improvement Proposals*, 2021. [Daring]. Tersedia: https://eips.ethereum.org/EIPS/eip-3326
