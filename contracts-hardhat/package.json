@@ -1,0 +1,23 @@
+{
+  "name": "amanahtrack-contracts",
+  "version": "1.0.0",
+  "description": "AmanahTrack Smart Contracts, Gas Benchmarks, Security Mocks, and Hardhat Test Suite",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "clean": "hardhat clean"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/node": "^20.11.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.17",
+    "hardhat-gas-reporter": "^1.0.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

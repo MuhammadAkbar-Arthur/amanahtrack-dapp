@@ -1,0 +1,156 @@
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+'solc --version' running
+'solc @openzeppelin=node_modules/@openzeppelin contracts/AmanahTrack.sol --combined-json abi,ast,bin,bin-runtime,srcmap,srcmap-runtime,userdoc,devdoc,hashes --evm-version cancun --allow-paths .,D:\UNRAM\Semester 5\Blockchain\amanahtrack-dapp\contracts-hardhat\contracts' running
+Compilation warnings/errors on contracts/AmanahTrack.sol:
+Warning: Transient storage as defined by EIP-1153 can break the composability of smart contracts: Since transient storage is cleared only at the end of the transaction and not at the end of the outermost call frame to the contract within a transaction, your contract may unintentionally misbehave when invoked multiple times in a complex transaction. To avoid this, be sure to clear all transient storage at the end of any call to your contract. The use of transient storage for reentrancy guards that are cleared at the end of the call is safe.
+   --> node_modules/@openzeppelin/contracts/utils/TransientSlot.sol:108:13:
+    |
+108 |             tstore(slot, value)
+    |             ^^^^^^
+
+
+INFO:Detectors:
+Detector: incorrect-exp
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) has bitwise-xor operator ^ instead of the exponentiation operator **: 
+	 - inverse = (3 * denominator) ^ 2 (node_modules/@openzeppelin/contracts/utils/math/Math.sol#259)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-exponentiation
+INFO:Detectors:
+Detector: divide-before-multiply
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (node_modules/@openzeppelin/contracts/utils/math/Math.sol#244)
+	- inverse = (3 * denominator) ^ 2 (node_modules/@openzeppelin/contracts/utils/math/Math.sol#259)
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (node_modules/@openzeppelin/contracts/utils/math/Math.sol#244)
+	- inverse *= 2 - denominator * inverse (node_modules/@openzeppelin/contracts/utils/math/Math.sol#263)
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (node_modules/@openzeppelin/contracts/utils/math/Math.sol#244)
+	- inverse *= 2 - denominator * inverse (node_modules/@openzeppelin/contracts/utils/math/Math.sol#264)
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (node_modules/@openzeppelin/contracts/utils/math/Math.sol#244)
+	- inverse *= 2 - denominator * inverse (node_modules/@openzeppelin/contracts/utils/math/Math.sol#265)
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (node_modules/@openzeppelin/contracts/utils/math/Math.sol#244)
+	- inverse *= 2 - denominator * inverse (node_modules/@openzeppelin/contracts/utils/math/Math.sol#266)
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (node_modules/@openzeppelin/contracts/utils/math/Math.sol#244)
+	- inverse *= 2 - denominator * inverse (node_modules/@openzeppelin/contracts/utils/math/Math.sol#267)
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) performs a multiplication on the result of a division:
+	- denominator = denominator / twos (node_modules/@openzeppelin/contracts/utils/math/Math.sol#244)
+	- inverse *= 2 - denominator * inverse (node_modules/@openzeppelin/contracts/utils/math/Math.sol#268)
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) performs a multiplication on the result of a division:
+	- low = low / twos (node_modules/@openzeppelin/contracts/utils/math/Math.sol#247)
+	- result = low * inverse (node_modules/@openzeppelin/contracts/utils/math/Math.sol#274)
+Math.invMod(uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#317-363) performs a multiplication on the result of a division:
+	- quotient = gcd / remainder (node_modules/@openzeppelin/contracts/utils/math/Math.sol#339)
+	- (gcd,remainder) = (remainder,gcd - remainder * quotient) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#341-348)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#divide-before-multiply
+INFO:Detectors:
+Detector: uninitialized-local
+AmanahTrack.createCampaign(string,uint8,uint96,uint48,string[],uint96[]).allocatedSum (contracts/AmanahTrack.sol#178) is a local variable never initialized
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#uninitialized-local-variables
+INFO:Detectors:
+Detector: timestamp
+AmanahTrack.donate(uint256) (contracts/AmanahTrack.sol#227-249) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > campaign.deadline (contracts/AmanahTrack.sol#233)
+AmanahTrack.voteMilestone(uint256,uint256,bool) (contracts/AmanahTrack.sol#298-329) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > milestone.votingDeadline (contracts/AmanahTrack.sol#314)
+AmanahTrack.releaseMilestone(uint256,uint256) (contracts/AmanahTrack.sol#334-370) uses timestamp for comparisons
+	Dangerous comparisons:
+	- deadlinePass = block.timestamp > milestone.votingDeadline && vFor > vAgainst && (vFor + vAgainst) * 4 >= totalWeight (contracts/AmanahTrack.sol#349-351)
+	- ! instantPass && ! deadlinePass (contracts/AmanahTrack.sol#353)
+AmanahTrack.rejectMilestone(uint256,uint256) (contracts/AmanahTrack.sol#375-397) uses timestamp for comparisons
+	Dangerous comparisons:
+	- deadlineReject = block.timestamp > milestone.votingDeadline && (vAgainst >= vFor || (vFor + vAgainst) * 4 < totalWeight) (contracts/AmanahTrack.sol#390-391)
+	- ! instantReject && ! deadlineReject (contracts/AmanahTrack.sol#393)
+AmanahTrack.claimRefund(uint256) (contracts/AmanahTrack.sol#402-425) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp <= campaign.deadline || campaign.totalRaised >= campaign.targetAmount (contracts/AmanahTrack.sol#407-408)
+AmanahTrack.getMilestone(uint256,uint256) (contracts/AmanahTrack.sol#482-514) uses timestamp for comparisons
+	Dangerous comparisons:
+	- milestoneId >= _campaigns[campaignId].milestoneCount (contracts/AmanahTrack.sol#500)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: assembly
+Panic.panic(uint256) (node_modules/@openzeppelin/contracts/utils/Panic.sol#50-56) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/Panic.sol#51-55)
+TransientSlot.tload(TransientSlot.AddressSlot) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#97-101) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#98-100)
+TransientSlot.tstore(TransientSlot.AddressSlot,address) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#106-110) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#107-109)
+TransientSlot.tload(TransientSlot.BooleanSlot) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#115-119) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#116-118)
+TransientSlot.tstore(TransientSlot.BooleanSlot,bool) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#124-128) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#125-127)
+TransientSlot.tload(TransientSlot.Bytes32Slot) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#133-137) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#134-136)
+TransientSlot.tstore(TransientSlot.Bytes32Slot,bytes32) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#142-146) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#143-145)
+TransientSlot.tload(TransientSlot.Uint256Slot) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#151-155) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#152-154)
+TransientSlot.tstore(TransientSlot.Uint256Slot,uint256) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#160-164) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#161-163)
+TransientSlot.tload(TransientSlot.Int256Slot) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#169-173) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#170-172)
+TransientSlot.tstore(TransientSlot.Int256Slot,int256) (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#178-182) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#179-181)
+Math.add512(uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#25-30) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#26-29)
+Math.mul512(uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#37-46) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#41-45)
+Math.tryMul(uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#73-84) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#76-80)
+Math.tryDiv(uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#89-97) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#92-95)
+Math.tryMod(uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#102-110) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#105-108)
+Math.mulDiv(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#206-277) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#229-236)
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#242-251)
+Math.tryModExp(uint256,uint256,uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#411-435) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#413-434)
+Math.tryModExp(bytes,bytes,bytes) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#451-473) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#463-472)
+Math._zeroBytes(bytes) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#478-490) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#482-484)
+Math.log2(uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#619-658) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/Math.sol#655-657)
+SafeCast.toUint(bool) (node_modules/@openzeppelin/contracts/utils/math/SafeCast.sol#1157-1161) uses assembly
+	- INLINE ASM (node_modules/@openzeppelin/contracts/utils/math/SafeCast.sol#1158-1160)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#assembly-usage
+INFO:Detectors:
+Detector: pragma
+3 different versions of Solidity are used:
+	- Version constraint 0.8.26 is used by:
+		-0.8.26 (contracts/AmanahTrack.sol#2)
+	- Version constraint ^0.8.20 is used by:
+		-^0.8.20 (node_modules/@openzeppelin/contracts/utils/Panic.sol#4)
+		-^0.8.20 (node_modules/@openzeppelin/contracts/utils/math/Math.sol#4)
+		-^0.8.20 (node_modules/@openzeppelin/contracts/utils/math/SafeCast.sol#5)
+	- Version constraint ^0.8.24 is used by:
+		-^0.8.24 (node_modules/@openzeppelin/contracts/utils/ReentrancyGuardTransient.sol#4)
+		-^0.8.24 (node_modules/@openzeppelin/contracts/utils/TransientSlot.sol#5)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#different-pragma-directives-are-used
+INFO:Detectors:
+Detector: solc-version
+Version constraint ^0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+	- MissingSideEffectsOnSelectorAccess.
+It is used by:
+	- ^0.8.20 (node_modules/@openzeppelin/contracts/utils/Panic.sol#4)
+	- ^0.8.20 (node_modules/@openzeppelin/contracts/utils/math/Math.sol#4)
+	- ^0.8.20 (node_modules/@openzeppelin/contracts/utils/math/SafeCast.sol#5)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#incorrect-versions-of-solidity
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in AmanahTrack.withdrawFunds() (contracts/AmanahTrack.sol#430-440):
+	- (ok,None) = address(msg.sender).call{value: amount}() (contracts/AmanahTrack.sol#436)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Detectors:
+Detector: too-many-digits
+Math.log2(uint256) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#619-658) uses literals with too many digits:
+	- r = r | byte(uint256,uint256)(x >> r,0x0000010102020202030303030303030300000000000000000000000000000000) (node_modules/@openzeppelin/contracts/utils/math/Math.sol#656)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#too-many-digits
+INFO:Slither:contracts/AmanahTrack.sol analyzed (6 contracts with 102 detectors), 43 result(s) found
