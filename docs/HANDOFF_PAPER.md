@@ -10,7 +10,7 @@
 | :--- | :--- | :--- |
 | Nama Proyek | **AmanahTrack** | DApp Pelacakan Donasi Kemanusiaan Berbasis *Milestone Escrow*, *Quadratic Voting*, & *Pull-over-Push Vault* |
 | Studi Kasus Unggulan | **Bantuan Kemanusiaan Darurat Gaza - Paket Pangan & Medis** | Mendukung multi-kategori (`0`: Kemanusiaan/Gaza, `1`: Bencana Alam, `2`: Medis, `3`: Pendidikan) |
-| URL Repositori GitHub | `[ISI_URL_REPO_GITHUB]` | `https://github.com/<USERNAME_GITHUB>/amanahtrack-dapp` (branch `main`) |
+| URL Repositori GitHub | `https://github.com/MuhammadAkbar-Arthur/amanahtrack-dapp` | Branch utama: `main` ([Buka Repositori](https://github.com/MuhammadAkbar-Arthur/amanahtrack-dapp)) |
 | Jaringan Target | Ethereum Sepolia Testnet | Chain ID: `11155111` (`0xaa36a7`) |
 | Versi Kompiler Solidity | `0.8.26` | `optimizer: { enabled: true, runs: 200 }`, `evmVersion: "cancun"` |
 | Alamat Kontrak `AmanahTrack` | `0x22E692487254C1F1C98647AFDC71F635d5E16bea` | https://sepolia.etherscan.io/address/0x22E692487254C1F1C98647AFDC71F635d5E16bea |
